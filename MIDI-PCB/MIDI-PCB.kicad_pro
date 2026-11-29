@@ -526,7 +526,7 @@
       "netlist": "",
       "plot": "Production/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../Production/MIDI-PCB.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
