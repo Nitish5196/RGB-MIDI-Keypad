@@ -77,6 +77,12 @@ Here is the link - https://lapse.hackclub.com/timelapse/-awHgWNXWeuk - **1.5hrs*
 added art to the PCB , exported gerber files and added BOM as csv and in readme tabular form . 
 https://lapse.hackclub.com/timelapse/6ve3WGSaY_u2
 https://lapse.hackclub.com/timelapse/IfFCZs6eKyKa
+# Edited the Readme
+so i decided to do the firmware durin build week cause its not optional rn ig , im happy with how the PCB turned out except for the ugly MPR121 (which i could have switched it to B.Cu , but then i would need a case for this to keep it safe and im lazy to go ahead like this ) 
+[ i closed the tab before commiting the readme and got scared tht i lost everything thank god  github had a restore option]
+![image](https://halflife.hackclub-assets.com/sessions/RXGGr7mRAaB2jnvurPIRsEWgx7vYT12E/ae670bcb9187d19fdc31cb64ebdfacb8d7760583f54d0cff86f8d86006927574.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/RXGGr7mRAaB2jnvurPIRsEWgx7vYT12E/20378251a88f23e20fa94f5c92547a8de202872dea6c8877fbc086273c14a12d.png)
 **Total time:1.12**
 
 
