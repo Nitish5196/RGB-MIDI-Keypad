@@ -12,6 +12,7 @@ A 25 key capacitive touch MIDI keypad PCB with :
 ### HERE IS THE IMAGE OF THE PCB 
 <img width="646" height="567" alt="image" src="https://github.com/user-attachments/assets/a0aa0ff2-8cec-4767-a94b-2a5f65dd928e" />
 <img width="587" height="519" alt="image" src="https://github.com/user-attachments/assets/872c73b0-a43b-4677-bf0a-a969b7a0c57f" />
+### Schematic
 <img width="813" height="547" alt="image" src="https://github.com/user-attachments/assets/e778bbda-52f9-469a-9e63-7270643a7bb0" />
 
 ## BOM:
